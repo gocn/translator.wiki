@@ -1,7 +1,7 @@
 
 ## 排版自动纠正
 一、安装autocorrect
-autocorrect地址：https://github.com/studygolang/autocorrect
+autocorrect地址：[autocorrect](https://github.com/studygolang/autocorrect)
 安装过程：
 ```shell
 // 下载autocorrect

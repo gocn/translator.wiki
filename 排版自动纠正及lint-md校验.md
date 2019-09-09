@@ -3,7 +3,9 @@
 - 本地执行lint-md校验markdown格式化
 
 ## 排版自动纠正
-PS：也可以使用lint-md的自动纠正功能，详见后文
+
+**PS**：也可以使用lint-md的自动纠正功能，详见后文
+
 一、安装autocorrect
 autocorrect地址：[autocorrect](https://github.com/studygolang/autocorrect)
 安装过程：

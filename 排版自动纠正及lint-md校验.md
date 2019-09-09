@@ -3,6 +3,7 @@
 - 本地执行lint-md校验markdown格式化
 
 ## 排版自动纠正
+PS：也可以使用lint-md的自动纠正功能，详见后文
 一、安装autocorrect
 autocorrect地址：[autocorrect](https://github.com/studygolang/autocorrect)
 安装过程：
@@ -95,6 +96,8 @@ index ef1885d..29616c0 100644
 
 由于lint-md官方docker镜像最近存在问题，目前先使用 [fivezh/lint-md:cli](https://hub.docker.com/r/fivezh/lint-md) 封装的镜像
 
+### lint-md 进行markdown格式校验
+
 本地运行lint-md进行markdown格式校验：(这里通过docker方式，注意将命令中`hello.md`替换为你的文件名)
 
 命令：`docker run --rm -it -v$(pwd)/hello.md:/docs fivezh/lint-md:cli /docs/`
@@ -118,6 +121,29 @@ index ef1885d..29616c0 100644
    5:5-5:6               space-round-alphabet          No space between Chinese and alphabet. '这是Go语言的翻译规范，'
 
 Lint total 1 files, 0 warnings 6 errors
+```
+### 利用lint-md进行排版纠正
+
+命令：`lint-md -f hello.md`
+
+示例：
+
+```
+diff --git a/hello.md b/hello.md
+index 308e86f..b841743 100644
+--- a/hello.md
++++ b/hello.md
+@@ -1,7 +1,7 @@
+-#标题1
++#标题 1
+ 这是有问题的原文
+-内容中包含英文单词hello，数字1等
++内容中包含英文单词 hello，数字 1 等
+ 包含代码片段：
+-```
++```plain
+ > go build
+ ```
 ```
 
 ## 排版完整操作流程

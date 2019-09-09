@@ -1,4 +1,4 @@
-[toc]
+
 ## 排版自动纠正
 一、安装autocorrect
 autocorrect地址：https://github.com/studygolang/autocorrect

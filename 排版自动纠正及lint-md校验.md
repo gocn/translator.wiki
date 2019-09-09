@@ -92,9 +92,13 @@ index ef1885d..29616c0 100644
 由于lint-md官方docker镜像最近存在问题，目前先使用[fivezh/lint-md](https://hub.docker.com/r/fivezh/lint-md)封装的镜像
 
 本地运行lint-md进行markdown格式校验：(这里通过docker方式，注意将命令中`hello.md`替换为你的文件名)
+
 命令：`docker run --rm -it -v$(pwd)/hello.md:/docs fivezh/lint-md:cli2 /docs/`
+
 作用：通过lint-md校验当前目录下的`hello.md`
+
 示例：
+
 ```
 > docker run --rm -it -v$(pwd)/hello.md:/docs fivezh/lint-md:cli2 /docs/
 //docs
@@ -113,6 +117,7 @@ Lint total 1 files, 0 warnings 6 errors
 ```
 
 ## 排版完整操作流程
+
 ```
 > autocorrect s -w hello.md // 中英文间添加空格
 > autocorrect c -w hello.md // 英文术语大小写纠错，选用，有误处理case

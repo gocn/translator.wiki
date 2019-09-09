@@ -96,6 +96,20 @@ index ef1885d..29616c0 100644
 ## lint-md校验
 依赖：[lint-md](https://github.com/hustcc/lint-md)
 
+命令：
+
+```
+Usage: lint-md <lint-md> <files...> [options]
+
+lint your markdown files
+
+Options:
+  -v, --version                  output the version number
+  -c, --config [configure-file]  use the configure file, default .lintmdrc
+  -f, --fix                      fix the errors automatically
+  -h, --help                     output usage information
+```
+
 由于lint-md官方docker镜像最近存在问题，目前先使用 [fivezh/lint-md:cli](https://hub.docker.com/r/fivezh/lint-md) 封装的镜像
 
 ### lint-md 进行markdown格式校验

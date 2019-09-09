@@ -49,6 +49,7 @@ COPYRIGHT:
 命令解析：
 - `s`：相当于`space`参数，【给中英文之间加入合理的空格】
 - `-w`：此参数在命令说明中未给出，作用是【修改直接覆盖源文件】
+
 示例：
 ```
 > autocorrect s -w hello.md
@@ -60,14 +61,14 @@ index 68c9959..4e513b3 100644
 @@ -1,3 +1,3 @@
  #hell world
 -这是一个test测试
--这里有数字1又有单次hello world，还有[链接](http://www.google.com/)会如何
+-这里有数字1又有单词hello world，还有[链接](http://www.google.com/)会如何
 +这是一个 test 测试
-+这里有数字 1 又有单次 hello world，还有[Link](http://www.google.com/)会如何
++这里有数字 1 又有单词 hello world，还有[Link](http://www.google.com/)会如何
 ```
 
 ### 纠正专用名词大小写
 
-目前此功能有一定误伤，建议书写时形成大小写规范，不直接此自动纠正功能。
+目前此功能有一定误处理，建议书写时形成大小写规范，不直接此自动纠正功能。
 ```
 diff --git a/hello.md b/hello.md
 index ef1885d..29616c0 100644
